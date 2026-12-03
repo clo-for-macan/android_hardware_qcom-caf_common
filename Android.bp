@@ -964,10 +964,16 @@ prebuilt_hidl_interfaces {
     ],
 }
 
+kernel_headers {
+    name: "caf_device_kernel_headers",
+    vendor_available: true,
+    recovery_available: true,
+}
+
 cc_defaults {
     name: "generated_kernel_header_defaults",
-    header_libs: ["device_kernel_headers"],
-    export_header_lib_headers: ["device_kernel_headers"],
+    header_libs: ["caf_device_kernel_headers"],
+    export_header_lib_headers: ["caf_device_kernel_headers"],
     vendor_available: true,
     recovery_available: true,
 }
