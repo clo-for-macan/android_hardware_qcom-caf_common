@@ -963,3 +963,11 @@ prebuilt_hidl_interfaces {
         "vendor.qti.hardware.wigig.netperftuner@1.0::INetPerfTuner",
     ],
 }
+
+cc_defaults {
+    name: "generated_kernel_header_defaults",
+    header_libs: ["device_kernel_headers"],
+    export_header_lib_headers: ["device_kernel_headers"],
+    vendor_available: true,
+    recovery_available: true,
+}
